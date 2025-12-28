@@ -1,0 +1,42 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-c",
+      "-g",
+      "-Wall",
+      "-Werror",
+      "-Wvarargs",
+      "-fPIC",
+      "-Icompiler/src",
+      "-I/home/ayden/workspace/github.com/AydenRobert/c_tools/src",
+      "-DDOEXPORT",
+      "-o",
+      "obj/compiler/other.o",
+      "compiler/src/other.c"
+    ],
+    "directory": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c",
+    "file": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c/compiler/src/other.c",
+    "output": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c/obj/compiler/other.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-c",
+      "-g",
+      "-Wall",
+      "-Werror",
+      "-Wvarargs",
+      "-fPIC",
+      "-DDOEXPORT",
+      "-Icompiler/src",
+      "-I/home/ayden/workspace/github.com/AydenRobert/c_tools/src",
+      "-o",
+      "obj/cli/main.o",
+      "cli/src/main.c"
+    ],
+    "directory": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c",
+    "file": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c/cli/src/main.c",
+    "output": "/home/ayden/workspace/github.com/AydenRobert/media_wiki_compilers/c/obj/cli/main.o"
+  }
+]
